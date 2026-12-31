@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/data/
+!/data/short.jsonl
+!/data/graph.jsonl
+!/data/policy.jsonl
+!/data/equality.jsonl
+!/data/instructions.json
+!/tept_cm/
+!/tept_cm/*.py
+!/tests/
+!/tests/*.py
+!/data/controls.jsonl
+!/data/bulletins.jsonl
