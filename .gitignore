@@ -13,3 +13,11 @@
 !/tests/*.py
 !/data/controls.jsonl
 !/data/bulletins.jsonl
+
+!/acl_push/
+!/acl_push/build_acl_push_part2.py
+!/acl_push/build_acl_push_tasks.py
+!/acl_push/run_acl_fast.py
+!/acl_push/run_acl_push.py
+!/acl_push/run_acl_push_part2.py
+!/acl_push/launch_fast.sh
