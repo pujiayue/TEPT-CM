@@ -1,7 +1,5 @@
 # TEPT-CM
 
-Code for *Verdicts Are Not Enough: When Language Models Accept Reports That Their Rules Reject*.
-
 ## Installation
 
 Python 3.12.
